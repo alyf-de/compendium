@@ -706,7 +706,7 @@ def get_edit_route(page):
 @frappe.request_cache
 def get_app_pyproject(app):
 	"""Parsed pyproject.toml for an installed app, or an empty dict."""
-	from tomli import load
+	from tomllib import load
 
 	pyproject_path = os.path.join(os.path.dirname(get_app_path(app)), "pyproject.toml")
 	if not os.path.isfile(pyproject_path):
