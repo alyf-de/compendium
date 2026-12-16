@@ -1,9 +1,14 @@
 {
  "content": null,
+ "creation": "2026-12-15 08:27:37.431190",
  "docstatus": 0,
  "doctype": "Page",
+ "idx": 0,
+ "modified": "2026-12-16 20:47:53.788129",
+ "modified_by": "Administrator",
  "module": "Compendium",
  "name": "docs",
+ "owner": "Administrator",
  "page_name": "docs",
  "roles": [
   {
@@ -11,6 +16,9 @@
   }
  ],
  "script": null,
+ "shared_page": 0,
  "standard": "Yes",
+ "style": null,
+ "system_page": 1,
  "title": "Documentation"
 }
